@@ -1262,6 +1262,12 @@
         "price": 0.002195,
         "score": 76,
         "symbol": "ZOGE"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.002119,
+        "score": 62,
+        "symbol": "ZOGE"
       }
     ],
     "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": [
@@ -1348,6 +1354,12 @@
         "price": 0.001321,
         "score": 60,
         "symbol": "three"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.001207,
+        "score": 56,
+        "symbol": "three"
       }
     ],
     "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": [
@@ -1400,20 +1412,6 @@
         "symbol": "TESTNET"
       }
     ],
-    "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe": [
-      {
-        "ts": 1798516537121,
-        "price": 0.0003117,
-        "score": 51,
-        "symbol": "PEPAD"
-      },
-      {
-        "ts": 1798617003674,
-        "price": 0.000277,
-        "score": 51,
-        "symbol": "PEPAD"
-      }
-    ],
     "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": [
       {
         "ts": 1798545786668,
@@ -1438,26 +1436,6 @@
         "price": 0.00004715,
         "score": 48,
         "symbol": "FIDEL"
-      }
-    ],
-    "5PsVcf2LoHSqjpmiU2cu6K1pA8UVPa1EoRhtfyjqpump": [
-      {
-        "ts": 1798573951535,
-        "price": 0.00003129,
-        "score": 70,
-        "symbol": "PUMPATHON"
-      },
-      {
-        "ts": 1798592585522,
-        "price": 0.000002681,
-        "score": 27,
-        "symbol": "PUMPATHON"
-      },
-      {
-        "ts": 1798617003674,
-        "price": 0.000001693,
-        "score": 30,
-        "symbol": "PUMPATHON"
       }
     ],
     "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump": [
@@ -1536,6 +1514,12 @@
         "price": 0.0001149,
         "score": 59,
         "symbol": "BABYZOGE"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.0001346,
+        "score": 50,
+        "symbol": "BABYZOGE"
       }
     ],
     "HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump": [
@@ -1602,20 +1586,6 @@
         "price": 0.0001129,
         "score": 48,
         "symbol": "QUINNIE"
-      }
-    ],
-    "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.0001927,
-        "score": 68,
-        "symbol": "BRIAN"
-      },
-      {
-        "ts": 1798617003674,
-        "price": 0.00001306,
-        "score": 23,
-        "symbol": "BRIAN"
       }
     ],
     "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump": [
@@ -1690,44 +1660,6 @@
         "symbol": "2027"
       }
     ],
-    "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.000127,
-        "score": 46,
-        "symbol": "MEME2027"
-      },
-      {
-        "ts": 1798617003674,
-        "price": 0.00008681,
-        "score": 51,
-        "symbol": "MEME2027"
-      }
-    ],
-    "4xT2QV6d32DfY5KmJGAZokUGBtzNH2GgA4v4dTCRpump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.000003377,
-        "score": 45,
-        "symbol": "ZECCA"
-      }
-    ],
-    "CutEXvt7zGnQP3E5CJTzvPhHfopCHJKy9xjMAP1Vpump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.000001756,
-        "score": 45,
-        "symbol": "Payload"
-      }
-    ],
-    "4Yfo9pGahNAJQ8HxFu9K5651NfuYkPRQWhHitBDHpump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.000001164,
-        "score": 40,
-        "symbol": "GROK"
-      }
-    ],
     "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": [
       {
         "ts": 1798592585522,
@@ -1746,44 +1678,6 @@
         "price": 0.00001268,
         "score": 67,
         "symbol": "SIR"
-      }
-    ],
-    "4W4tVm9EFc4aqDu7HxcDKqVNfNogsrVrLX2WY3ozpump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.000003676,
-        "score": 38,
-        "symbol": "CRASHERS"
-      }
-    ],
-    "8AsSsQVYMdGg3pkjLG1ibuYMmyjya5991bCabgjwordy": [
-      {
-        "ts": 1798592585522,
-        "price": 0.000001777,
-        "score": 38,
-        "symbol": "WORDY"
-      }
-    ],
-    "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.00001896,
-        "score": 36,
-        "symbol": "HP"
-      },
-      {
-        "ts": 1798617003674,
-        "price": 0.000009682,
-        "score": 39,
-        "symbol": "HP"
-      }
-    ],
-    "8XpyXJt2gSvsunwWbQxRRfUbrj4RLFVsJwqAR57Qpump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.000001418,
-        "score": 29,
-        "symbol": "VRAM"
       }
     ],
     "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump": [
@@ -1806,70 +1700,6 @@
         "symbol": "Wifyear"
       }
     ],
-    "Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump": [
-      {
-        "ts": 1798592585522,
-        "price": 0.000002008,
-        "score": 25,
-        "symbol": "OBL"
-      }
-    ],
-    "BpJHSGavJtgmQ45s54xmxerMXqwP7ZfBtzNdJZWzpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000001845,
-        "score": 81,
-        "symbol": "LEMMA"
-      }
-    ],
-    "4KDt9Yx3dMiZn8hUuXmKuRpDxgfX5DJtymW8VGKvpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.00001267,
-        "score": 79,
-        "symbol": "BOGD"
-      }
-    ],
-    "2iGkMddoFQgPGAHAjFzvVm4NPxP5BogHGCXBmiyZpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000005335,
-        "score": 79,
-        "symbol": "MERCY"
-      }
-    ],
-    "HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.00001511,
-        "score": 79,
-        "symbol": "RUSH"
-      }
-    ],
-    "7QbkYmzbdfDVzoR1NKwYEr5mQdQ3FoUMqw1ChUjeNDyR": [
-      {
-        "ts": 1798617003674,
-        "price": 0.00002338,
-        "score": 58,
-        "symbol": "STF"
-      }
-    ],
-    "BUChYdAKKajPof83xHVWV1uKZQSwwg5pAn5onBgzpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000004681,
-        "score": 58,
-        "symbol": "CCGTA6"
-      }
-    ],
-    "Cw834YgeTzZ8YHBj4YMAjCGsgD4aEeDMmLJUgiwepump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000002285,
-        "score": 57,
-        "symbol": "NOCAP"
-      }
-    ],
     "GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump": [
       {
         "ts": 1798617003674,
@@ -1882,70 +1712,6 @@
         "price": 0.00004516,
         "score": 32,
         "symbol": "NEBULA"
-      }
-    ],
-    "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.0004156,
-        "score": 51,
-        "symbol": "AINN"
-      }
-    ],
-    "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.0001396,
-        "score": 51,
-        "symbol": "LOOKSMAX"
-      }
-    ],
-    "GAmqJcvYeJx1bt8X5XcetNMjPKQVz2zYz4L31etNpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000001826,
-        "score": 49,
-        "symbol": "KABUTOSHI"
-      }
-    ],
-    "9bQ8c3PftgMfFoRZLzoN12j3jm7HpxVpShLn55dtpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000002467,
-        "score": 48,
-        "symbol": "POOLS"
-      }
-    ],
-    "hDpn6kRdqTn6AgdDc1UAgL6uhjjjfpXPJh7hLqnpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000005185,
-        "score": 48,
-        "symbol": "Catholic"
-      }
-    ],
-    "CuQFZbgCYSbcVbnKSsP8NH65UXt1zFgk1c38WM7kLRLR": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000001729,
-        "score": 47,
-        "symbol": "LR"
-      }
-    ],
-    "6iEMYj6EaA2ifei2LfNzyv11nLYsjsXfWU14t3S88GpM": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000001968,
-        "score": 47,
-        "symbol": "ACRT"
-      }
-    ],
-    "2rLR6D4kNN3qhuv5e3jJFkjA8JF5ALex6rRX6jPupump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000001759,
-        "score": 46,
-        "symbol": "½"
       }
     ],
     "2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R": [
@@ -1962,14 +1728,6 @@
         "symbol": "DINO"
       }
     ],
-    "49jvE5bkbzj35QHrYxPdksatoPfbWB5kPGbGFeKvpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000003716,
-        "score": 44,
-        "symbol": "$HH"
-      }
-    ],
     "D4zExDYya22LjuoAimdsmRLKGNGqJXd7SCAqQe3apump": [
       {
         "ts": 1798617003674,
@@ -1982,22 +1740,6 @@
         "price": 0.000001923,
         "score": 59,
         "symbol": "CRAZY"
-      }
-    ],
-    "Y5hGU8e72NczgzcLhTF6zkqSHKH9hLaycBtjhXDpump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000002665,
-        "score": 40,
-        "symbol": "1"
-      }
-    ],
-    "4jsoKVbHXgb2ywD9dnHUwwPXSGxTeSB81XmDSzx3pump": [
-      {
-        "ts": 1798617003674,
-        "price": 0.000002467,
-        "score": 39,
-        "symbol": "22M"
       }
     ],
     "XB4QxhQ9ZtkqGKQfTJYbHUMEqZNuEh3wzEdnRBbpump": [
@@ -2446,6 +2188,12 @@
         "price": 0.0001902,
         "score": 47,
         "symbol": "WIFYEAR"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.00002527,
+        "score": 53,
+        "symbol": "WIFYEAR"
       }
     ],
     "BTqDKQoHnoXhxBgLCjRkppX9Djgzdw1xodj4Vbfopump": [
@@ -2734,6 +2482,12 @@
         "price": 0.00000176,
         "score": 66,
         "symbol": "CHIM"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.000001701,
+        "score": 50,
+        "symbol": "CHIM"
       }
     ],
     "2eFzhXMPHAJw8rvfjYfKNM5tjQ8WeKXnEpZqbyKsC1Y6": [
@@ -2830,6 +2584,12 @@
         "price": 0.0000165,
         "score": 45,
         "symbol": "Holdyear"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.00000154,
+        "score": 21,
+        "symbol": "Holdyear"
       }
     ],
     "ADYoia29Pkx5mkiy9Sudz3LNnqGK1NkwQfM1UjARhigh": [
@@ -2846,6 +2606,12 @@
         "price": 0.000002289,
         "score": 44,
         "symbol": "JETBIRB"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.000001855,
+        "score": 57,
+        "symbol": "JETBIRB"
       }
     ],
     "3LxzbCZAPPri1VHf1XoMVQY5GRVNxaWyWqcYXrsupump": [
@@ -2853,6 +2619,12 @@
         "ts": 1798682248709,
         "price": 0.00001134,
         "score": 44,
+        "symbol": "NOVA"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.000006727,
+        "score": 22,
         "symbol": "NOVA"
       }
     ],
@@ -2902,6 +2674,12 @@
         "price": 0.000001971,
         "score": 24,
         "symbol": "pumployed"
+      },
+      {
+        "ts": 1798708006650,
+        "price": 0.000001637,
+        "score": 24,
+        "symbol": "pumployed"
       }
     ],
     "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump": [
@@ -2927,9 +2705,249 @@
         "score": 19,
         "symbol": "HORSEFLY"
       }
+    ],
+    "4yhgCHqYuenxHgngxn8LrzJNZR9oVNGmD5QDhCLRpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000008239,
+        "score": 79,
+        "symbol": "BRAIN"
+      }
+    ],
+    "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.0004295,
+        "score": 72,
+        "symbol": "faucet"
+      }
+    ],
+    "GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.00002702,
+        "score": 69,
+        "symbol": "VIRUS"
+      }
+    ],
+    "BaCeNJZBLping4G4yZ7wSNYwhB4LwYfh24NVibbQpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001703,
+        "score": 69,
+        "symbol": "L A T Ξ N T"
+      }
+    ],
+    "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.00005625,
+        "score": 68,
+        "symbol": "ZMASK"
+      }
+    ],
+    "m53ZCH5qb8qScrKadRNZLRPwZm8KQBnygj94dJrpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.00003889,
+        "score": 67,
+        "symbol": "New year "
+      }
+    ],
+    "A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.00001624,
+        "score": 63,
+        "symbol": "FRIED"
+      }
+    ],
+    "AHGNz4U9zW75fxHgVmxQ6hxakCLCMmEGtHpfi4ebpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000002337,
+        "score": 61,
+        "symbol": "BOOP"
+      }
+    ],
+    "9E8v4Wctqb8o2ihH1bsnKPF7d43rbB6ZxBdcfQKrpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000002918,
+        "score": 60,
+        "symbol": "Enero"
+      }
+    ],
+    "4xSBZBeVvAeBAcPDzBqooRL2EGNixM9twDnRPRQSpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001882,
+        "score": 54,
+        "symbol": "Pusheen"
+      }
+    ],
+    "Bca2EjsApZC2i2aNcGEfHNsLCNcUF7LyhyhMrUCnpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000007411,
+        "score": 49,
+        "symbol": "goated"
+      }
+    ],
+    "EgKLkYGJs7UdzbuLuCAhY5uHc7n7a9iPRrDmYW2pump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000002134,
+        "score": 48,
+        "symbol": "Goat"
+      }
+    ],
+    "QwXBhYQY38RZDy25jxJZoDgpGPV5cnpppQaKrYVpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001943,
+        "score": 48,
+        "symbol": "MMA"
+      }
+    ],
+    "HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC": [
+      {
+        "ts": 1798708006650,
+        "price": 0.0000193,
+        "score": 47,
+        "symbol": "ZOLO"
+      }
+    ],
+    "3fX1NGXnBvnb7tYtF9PVFNt5KseyKepVq8aygTq9pump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001917,
+        "score": 47,
+        "symbol": "goat"
+      }
+    ],
+    "6wf1t9VuFnT5J5Vt919TjGew95W75wK3aMFEM2XASTRA": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000003789,
+        "score": 46,
+        "symbol": "AMM"
+      }
+    ],
+    "6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.00004564,
+        "score": 45,
+        "symbol": "CLAUDE"
+      }
+    ],
+    "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": [
+      {
+        "ts": 1798708006650,
+        "price": 0.00003777,
+        "score": 41,
+        "symbol": "PLUTO"
+      }
+    ],
+    "D6GEHfvRJpaDxQqRR4qNbwQrmc2oxQ9KQqwe7y62pump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000002277,
+        "score": 40,
+        "symbol": "67"
+      }
+    ],
+    "28f3hcfHngoJN1KCKkYrpnKn3fyZ6q1vuMQXcyC2pump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000003573,
+        "score": 39,
+        "symbol": "Bosz"
+      }
+    ],
+    "HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000004917,
+        "score": 39,
+        "symbol": "CL"
+      }
+    ],
+    "C2gnMi4ZEhRmgtwvMvmZ1FVDtpmZAV1TxX9jR1C2pump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000004488,
+        "score": 38,
+        "symbol": "bob"
+      }
+    ],
+    "vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001995,
+        "score": 37,
+        "symbol": "ZNUT"
+      }
+    ],
+    "HCYaw5MJJUbTEFq3rNTccfmf5kyHwBSSHSKnUqSpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001484,
+        "score": 37,
+        "symbol": "Flood"
+      }
+    ],
+    "5fEmihyj5UYT3qeGq5K6fe12Wc4KkR9ieHyCvV31pump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000002068,
+        "score": 37,
+        "symbol": "DOTS"
+      }
+    ],
+    "CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki": [
+      {
+        "ts": 1798708006650,
+        "price": 0.00002139,
+        "score": 34,
+        "symbol": "MKI"
+      }
+    ],
+    "3L5BcwrbbZEFh5r3EnAJMdEYJazViof8NwMu68TMpump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001154,
+        "score": 30,
+        "symbol": "XNN"
+      }
+    ],
+    "3zJJCFzhn1pYviXGCyzkRcCeCjpm3rfemmhEYLc5pump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001576,
+        "score": 28,
+        "symbol": "22M"
+      }
+    ],
+    "3xQtisEp7AJCztgQzWyACy8sB8kXnYuthxmCg3uWGoaT": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001637,
+        "score": 26,
+        "symbol": "火羊"
+      }
+    ],
+    "6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump": [
+      {
+        "ts": 1798708006650,
+        "price": 0.000001544,
+        "score": 25,
+        "symbol": "SOLICUP"
+      }
     ]
   },
   "running": true,
-  "lastRun": "2026-12-31T01:57:28.709Z",
+  "lastRun": "2026-12-31T09:06:46.650Z",
   "lastStatus": "OK"
 }
